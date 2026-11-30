@@ -60,7 +60,12 @@ layout: default
             [<a href="{{ cv_url }}" target="_blank" rel="noopener noreferrer">CV</a>]
           {% endif %}
           {% if site.data.socials.scholar_userid %}
-            [<a href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener noreferrer">Scholar</a>]
+            [<a
+              href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Scholar</a
+            >]
           {% endif %}
           {% if site.data.socials.linkedin_username %}
             [<a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>]
