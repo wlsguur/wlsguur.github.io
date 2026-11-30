@@ -38,7 +38,7 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+    <div class="clearfix about-content">{{ content }}</div>
 
     <!-- Social -->
     {% if page.social %}
@@ -53,18 +53,20 @@ layout: default
       {% endif %}
       <div class="social">
         <div class="contact-links">
-          {% for social in site.data.socials %}
-            {% case social[0] %}
-              {% when 'email' %}
-                [<a href="mailto:{{ social[1] | encode_email }}">Email</a>]
-              {% when 'github_username' %}
-                [<a href="https://github.com/{{ social[1] }}" target="_blank" rel="noopener noreferrer">Github</a>]
-              {% when 'linkedin_username' %}
-                [<a href="https://www.linkedin.com/in/{{ social[1] }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>]
-            {% endcase %}
-          {% endfor %}
+          {% if site.data.socials.email %}
+            [<a href="mailto:{{ site.data.socials.email | encode_email }}">Email</a>]
+          {% endif %}
           {% if cv_url %}
             [<a href="{{ cv_url }}" target="_blank" rel="noopener noreferrer">CV</a>]
+          {% endif %}
+          {% if site.data.socials.scholar_userid %}
+            [<a href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener noreferrer">Scholar</a>]
+          {% endif %}
+          {% if site.data.socials.linkedin_username %}
+            [<a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>]
+          {% endif %}
+          {% if site.data.socials.github_username %}
+            [<a href="https://github.com/{{ site.data.socials.github_username }}" target="_blank" rel="noopener noreferrer">GitHub</a>]
           {% endif %}
         </div>
 
