@@ -42,6 +42,9 @@ ninja.data = [{
           section: "News",},{id: "news-my-two-recent-papers-l3g-world-and-world-observer-are-now-out-check-out-the-project-pages-for-details",
           title: '🚀 My two recent papers, L3G-World and World Observer are now out! Check...',
           description: "",
+          section: "News",},{id: "news-l3g-world-has-been-accepted-to-iclr-2027",
+          title: '🎉 L3G-World has been accepted to ICLR 2027!',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
